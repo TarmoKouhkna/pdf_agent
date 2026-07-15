@@ -3,7 +3,27 @@
 Pick a Word file (`.docx` or `.doc`) on your computer and get a PDF saved
 **right next to it, in the same folder**.
 
-## Quick start
+## Easiest way (Windows + Microsoft Word) — no admin, no install
+
+If you have Microsoft Word, you don't need Python or admin rights at all:
+
+1. **Double-click `Convert to PDF (Word).cmd`.**
+2. A window opens — choose your Word file.
+3. The PDF appears in the same folder. Done.
+
+This uses Word itself through a built-in Windows script (`Convert-WordToPdf.ps1`),
+so there's nothing to install. Perfect if you're **not an administrator** on the
+computer.
+
+> Prefer the command line?
+> ```
+> powershell -ExecutionPolicy Bypass -File Convert-WordToPdf.ps1 "C:\path\my report.docx"
+> ```
+
+The rest of this README covers the cross-platform Python version, which also
+works without Word (via LibreOffice).
+
+## Quick start (Python version)
 
 ### Windows
 1. Install [Python](https://www.python.org/downloads/) (tick *"Add Python to PATH"* during install).
