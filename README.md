@@ -5,20 +5,32 @@ Pick a Word file (`.docx` or `.doc`) on your computer and get a PDF saved
 
 ## Easiest way (Windows + Microsoft Word) — no admin, no install
 
-If you have Microsoft Word, you don't need Python or admin rights at all:
+If you have Microsoft Word, you don't need Python or admin rights at all. There
+are three ways to use it — pick whichever you like:
 
-1. **Double-click `Convert to PDF (Word).cmd`.**
-2. A window opens — choose your Word file.
-3. The PDF appears in the same folder. Done.
+**1. Double-click**
+- Double-click **`Convert to PDF (Word).cmd`** → a picker opens → choose your
+  Word file → the PDF appears in the same folder.
 
-This uses Word itself through a built-in Windows script (`Convert-WordToPdf.ps1`),
-so there's nothing to install. Perfect if you're **not an administrator** on the
+**2. Drag and drop**
+- Drag one or more Word files **onto** `Convert to PDF (Word).cmd`. They all get
+  converted, each PDF saved next to its Word file.
+
+**3. Right-click → Send to → Convert to PDF** *(set up once)*
+- Double-click **`Add to Send To menu.cmd`** one time. (Removes with
+  `Remove from Send To menu.cmd`.)
+- After that: right-click any Word file in Explorer → **Send to → Convert to
+  PDF**. Works on several selected files at once too.
+
+All of this uses Word itself through built-in Windows scripts — nothing to
+install, no administrator rights. Perfect if you're **not an admin** on the
 computer.
 
 > Prefer the command line?
 > ```
 > powershell -ExecutionPolicy Bypass -File Convert-WordToPdf.ps1 "C:\path\my report.docx"
 > ```
+> You can pass several files, separated by spaces.
 
 The rest of this README covers the cross-platform Python version, which also
 works without Word (via LibreOffice).
