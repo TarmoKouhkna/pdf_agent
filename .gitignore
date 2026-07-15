@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# LibreOffice profile/lock files created when converting
+.~lock.*#
+.config/
+.cache/
+
+# OS cruft
+.DS_Store
+Thumbs.db

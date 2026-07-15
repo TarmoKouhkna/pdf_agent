@@ -1,0 +1,7 @@
+# Optional: enables high-fidelity conversion using Microsoft Word.
+# Only useful on Windows or macOS with Microsoft Word installed.
+# If you don't have Word, install LibreOffice instead and skip this file.
+docx2pdf>=0.1.8 ; platform_system == "Windows" or platform_system == "Darwin"
+
+# Required by docx2pdf on Windows to drive Word via COM.
+pywin32>=306 ; platform_system == "Windows"
